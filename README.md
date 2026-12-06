@@ -1,6 +1,7 @@
 # Agentic ERP Overlay (ServiceNow Fluent + Bedrock)
 
 [![Portfolio Hub](https://img.shields.io/badge/0trust.dev-Portfolio%20Hub-0052CC?logo=google-cloud&logoColor=white)](https://0trust.dev)
+[![Upstream Reference](https://img.shields.io/badge/Role-Upstream%20Reference%20(Lab%202)-64748b.svg)](https://github.com/c2pig/0trust-lab-agentic-transaction)
 [![Ecosystem Pillar](https://img.shields.io/badge/Ecosystem-Pillar%204:%20System%20of%20Action-blueviolet)](https://0trust.dev#pillar-catalog)
 [![Framework: ServiceNow Fluent](https://img.shields.io/badge/Framework-ServiceNow%20Fluent%20(SDK%204.14)-81B441?logo=servicenow&logoColor=white)](https://developer.servicenow.com)
 [![Model Runtime: AWS Bedrock](https://img.shields.io/badge/Runtime-AWS%20Bedrock%20(SigV4)-FF9900?logo=amazon-aws&logoColor=white)](https://aws.amazon.com/bedrock/)
@@ -8,8 +9,8 @@
 [![Offline Build](https://img.shields.io/badge/Build-Offline%20Verified%20(now--sdk)-success)](#build--verification)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> **Enterprise System of Action for AI Governance**  
-> A production-grade ServiceNow Fluent application (scope `x_ent_erp_ovl`) orchestrating order-to-cash exception workflows with Amazon Bedrock runtime inference, AWS SigV4 request signing, dual audit trails, and strict Human-in-the-Loop (HITL) release gates.
+> **Upstream Reference Repository (Pillar 4 · Enterprise System of Action):**  
+> A production-grade ServiceNow Fluent application (scope `x_ent_erp_ovl`) orchestrating order-to-cash exception workflows with Amazon Bedrock runtime inference, AWS SigV4 request signing, dual audit trails, and strict Human-in-the-Loop (HITL) release gates — powering [**0trust.dev Lab 2 (`agentic-transaction`)**](https://lab.0trust.dev/agentic-transaction) ([`c2pig/0trust-lab-agentic-transaction`](https://github.com/c2pig/0trust-lab-agentic-transaction)).
 
 ---
 
